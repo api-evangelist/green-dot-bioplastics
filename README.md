@@ -96,7 +96,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 6.4** — minimal · rubric 0.30.0 · scored 2026-12-03
+**Kin Score 6.4** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -107,14 +107,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 2.4 |
 | Access clarity | 8.5 |
 
-**Agent readiness 0.0** — human-only
+**Agent readiness 3.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | — |
+| MCP Server | documented (partial credit) |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
